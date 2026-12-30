@@ -3,7 +3,7 @@
 ## Contact me
 ✉ : hjs1597@gmail.com
 <br>
-✉ : hj1539@truen.co.kr
+✉ : junehu@cresyn.com
 <br>
 
 ## 💪Github Stats
